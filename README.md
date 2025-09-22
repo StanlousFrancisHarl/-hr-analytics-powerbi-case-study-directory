@@ -46,6 +46,3 @@ Refer to the Metadata PDF for detailed schema.
 - `3_5_bookmarks.pbix` – Bookmark-enabled HR dashboard  
 - `certificate (1).pdf` – DataCamp certificate of completion  
 - `README.md` – Project documentation  
-
-## About
-This project demonstrates how HR data can be modeled and visualized in Power BI to uncover insights into employee demographics, performance, and attrition. Through data modeling, DAX calculations, and interactive dashboards, the analysis highlights key drivers of retention and equips HR teams with tools to improve decision-making.  
